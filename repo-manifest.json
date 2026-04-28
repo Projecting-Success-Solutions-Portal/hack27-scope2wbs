@@ -1,0 +1,118 @@
+{
+  "event": {
+    "name": "hack27",
+    "slug": "hack27",
+    "repo": "hack27",
+    "topics": [
+      "solution-centre",
+      "hack27",
+      "microsoft-teams",
+      "microsoft-forms",
+      "youtube",
+      "hackathon",
+      "innovation",
+      "solution-design",
+      "pitching",
+      "judging",
+      "challenge1",
+      "data-visualisation",
+      "dashboards",
+      "survey-data",
+      "ndas",
+      "workplace-harassment",
+      "policy-reform",
+      "data-evidence",
+      "advocacy",
+      "next-js"
+    ],
+    "technologies": [
+      "Microsoft Teams",
+      "Microsoft Forms",
+      "YouTube",
+      "data-visualisation",
+      "dashboards",
+      "survey-data",
+      "Next.js",
+      "TypeScript",
+      "Supabase",
+      "LLM",
+      "Tailwind CSS",
+      "Power BI",
+      "Microsoft Excel",
+      "PowerPoint",
+      "Python",
+      "Jupyter",
+      "pandas",
+      "scikit-learn",
+      "XGBoost",
+      "SHAP",
+      "NumPy",
+      "SciPy",
+      "matplotlib",
+      "Streamlit",
+      "Plotly",
+      "Ollama",
+      "AI",
+      "large-language-models",
+      "Microsoft 365",
+      "local-ai-models"
+    ]
+  },
+  "visibility": {
+    "event_repo": "public",
+    "team_repos": "public"
+  },
+  "repos": [
+    {
+      "type": "team",
+      "challenge_name": "EDF \u2013 Automated WBS Generator",
+      "challenge_description": "This challenge, presented by EDF, asks teams to automate the translation of narrative project scope documents into a clean, standardised four\u2011level Work Breakdown Structure (WBS). The aim is to reduce the time, inconsistency and error associated with manual schedule creation by using AI to generate structured initiation artefacts that are ready for estimating, scheduling and governance, while operating entirely within secure corporate environments such as an Office 365 tenant.",
+      "challenge_slug": "challenge2",
+      "team_name": "Scope2WBS",
+      "team_slug": "a",
+      "name": "hack27-scope2wbs",
+      "child_repo_path": "submissions/hack27-challenge2-a",
+      "url": "https://github.com/Projecting-Success-Solutions-Portal/hack27-scope2wbs.git",
+      "description": "Scope2WBS delivered Scope2WBS, a production\u2011ready system that automatically converts narrative project scope documents into structured Work Breakdown Structures within a secure Azure and Microsoft 365\u2011compatible environment. The solution integrates a local AI model with a web\u2011based interface to support compliant, repeatable project initiation.",
+      "key_outcomes": "Reduces manual effort and inconsistency in early project planning by enabling rapid, standardised WBS generation inside a secure corporate environment, supporting faster initiation and improved governance alignment.",
+      "important_files": [
+        {
+          "path": "V1 - Production Ready Version Codebase/readme.md",
+          "purpose": "Deployment and architecture guide describing the Scope2WBS solution, Azure setup and secure local AI integration."
+        }
+      ],
+      "required_fields": {
+        "summary": "A secure, production\u2011ready system that generates standardised Work Breakdown Structures directly from narrative scope documents.",
+        "problem": "Manual creation of WBS artefacts is slow, inconsistent and difficult to standardise within secure enterprise environments.",
+        "approach": "Run a local AI model on an Azure VM and expose it through a containerised web interface to transform scope text into structured WBS outputs.",
+        "deliverables": "Deployed Azure architecture, local AI inference setup, web interface and documentation for reproducible WBS generation."
+      },
+      "thumbnail_path": "",
+      "topics": [
+        "solution-centre",
+        "hack27",
+        "challenge2",
+        "azure",
+        "docker",
+        "ollama",
+        "qwen2-5",
+        "open-webui",
+        "ubuntu",
+        "work-breakdown-structure",
+        "secure-ai",
+        "project-initiation",
+        "automation",
+        "microsoft-365"
+      ],
+      "technologies": [
+        "Azure",
+        "Docker",
+        "Ollama",
+        "Qwen2.5",
+        "Open WebUI",
+        "Ubuntu"
+      ],
+      "members": []
+    }
+  ]
+}
